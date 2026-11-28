@@ -13,7 +13,7 @@ coverY: 0
 {% step %}
 <details>
 
-<summary><strong>엔트리 블록코딩 초급 (기존책 활용)</strong></summary>
+<summary><a href="https://drive.google.com/drive/folders/0Bxlz_NEGHyoPU05lSHNxT3BSVG8?resourcekey=0-AX-hHuiZ_GMVdm0jQlaFbQ"><strong>엔트리 블록코딩 초급 (기존 무료책 활용)</strong></a></summary>
 
 
 
@@ -23,7 +23,7 @@ coverY: 0
 {% step %}
 <details>
 
-<summary><strong>엔트리 블록코딩 중급 (기존책 활용)</strong></summary>
+<summary><a href="https://drive.google.com/drive/folders/0Bxlz_NEGHyoPU05lSHNxT3BSVG8?resourcekey=0-AX-hHuiZ_GMVdm0jQlaFbQ"><strong>엔트리 블록코딩 중급 (기존 무료책 활용)</strong></a></summary>
 
 
 
@@ -33,7 +33,7 @@ coverY: 0
 {% step %}
 <details>
 
-<summary><strong>엔트리+네오쏘코 기반 피지컬 컴퓨팅 (기존책 활용)</strong></summary>
+<summary><a href="https://play.google.com/store/apps/details?id=com.neopia.neobotbook&#x26;hl=ko"><strong>엔트리+네오쏘코 기반 피지컬 컴퓨팅 (제품 내 교재 활용)</strong></a></summary>
 
 
 
@@ -65,15 +65,14 @@ coverY: 0
 
 <summary><a href="http://jjlee.gitbook.io/pytthon-pygame_zero_basic"><strong>엔트리 기초책 기반 파이썬 초급</strong></a></summary>
 
-[이전 서인 엔트리-파이썬](https://app.gitbook.com/o/VlyovjzwlgPdLGXwHogx/s/nDUP8xZ7pbezrK2wo5dX/)을 통해 파이썬 생기초 문법을 뗀 사람들 위한 다음 단계의 책입니다.[네이버에서 공개한 엔트리 블록코딩 기초책(원제:  차근차근 따라하며 배우는 엔트리 프로그래밍-기초)의 7개 예제](https://m.blog.naver.com/erke2000/220640141178)를 파이썬 코딩으로 클론(clone)하면서 좀더 심화된 파이썬 텍스트 코딩과 문법을 배웁니다. 파이썬 게임제작 라이브러리인 파이게임(PyGame)을 더 간략화한 파이게임 제로(PyGame Zero) 라이브러리를 활용한 쉬운 접근을 시도합니다.[그 다음단계의 책](./#id-70)인 본격적인 파이썬 게임을 만들며 파이썬 코딩을 배우기 위한 사전 기초 지식을 습득하는 단계로 활용합니다.
+[이전 서인 엔트리-파이썬](https://app.gitbook.com/o/VlyovjzwlgPdLGXwHogx/s/nDUP8xZ7pbezrK2wo5dX/)을 통해 파이썬 생기초 문법을 뗀 사람들 위한 다음 단계의 책입니다.[네이버에서 공개한 엔트리 블록코딩 기초책(원제: 차근차근 따라하며 배우는 엔트리 프로그래밍-기초)의 7개 예제](https://m.blog.naver.com/erke2000/220640141178)를 파이썬 코딩으로 클론(clone)하면서 좀더 심화된 파이썬 텍스트 코딩과 문법을 배웁니다. 파이썬 게임제작 라이브러리인 파이게임(PyGame)을 더 간략화한 파이게임 제로(PyGame Zero) 라이브러리를 활용한 쉬운 접근을 시도합니다.[그 다음단계의 책](./#id-70)인 본격적인 파이썬 게임을 만들며 파이썬 코딩을 배우기 위한 사전 기초 지식을 습득하는 단계로 활용합니다.
 
 </details>
 {% endstep %}
 
 {% step %}
-{% columns %}
-{% column %}
 ## 텍스트 코딩 트랙
+
 {% stepper %}
 {% step %}
 <details>
@@ -108,24 +107,23 @@ coverY: 0
 {% step %}
 <details>
 
-<summary>데이터과학과 AI (저술필요)</summary>
+<summary><strong>데이터과학과 AI (저술필요)</strong></summary>
 
 
 
 </details>
 {% endstep %}
 {% endstepper %}
-{% endcolumn %}
 
-{% column %}
 ## 피지컬 컴퓨팅 트랙
+
 {% stepper %}
 {% step %}
 <details>
 
-<summary><strong>네오서킷 기반 전자회로 기초 (기존책 활용)</strong></summary>
+<summary><a href="https://www.youtube.com/playlist?list=PL9Hws9XMK7uSi6xHGo6WYkfE85KYOafJL"><strong>네오서킷 기반 전자회로 기초 (제품 내 교재 활용)</strong></a></summary>
 
-
+브레드보드 기초+전자회로 기초 학습 목적
 
 </details>
 {% endstep %}
@@ -135,7 +133,7 @@ coverY: 0
 
 <summary><a href="http://jjlee.gitbook.io/entry-arduino"><strong>엔트리 기반 아두이노 보드</strong></a></summary>
 
-본 서는 엔트리 블록코딩에 대한 기본 지식은 있으나, 아직 아두이노 C++텍스트 코딩에는 입문하지 못한,  **엔트리 블록코딩으로 아두이노 제어를 통해 피지컬컴퓨팅을 익히고자 하는 분/교육하고자 하는 분**들을 위해 씌여졌습니다.&#x20;
+본 서는 엔트리 블록코딩에 대한 기본 지식은 있으나, 아직 아두이노 C++텍스트 코딩에는 입문하지 못한, **엔트리 블록코딩으로 아두이노 제어를 통해 피지컬컴퓨팅을 익히고자 하는 분/교육하고자 하는 분**들을 위해 씌여졌습니다.
 
 </details>
 {% endstep %}
@@ -170,8 +168,6 @@ coverY: 0
 </details>
 {% endstep %}
 {% endstepper %}
-{% endcolumn %}
-{% endcolumns %}
 {% endstep %}
 {% endstepper %}
 
