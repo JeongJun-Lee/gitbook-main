@@ -1,8 +1,9 @@
 ---
 description: 각 책의 제목을 클릭하시면 책을 읽으실 수 있습니다.
 cover: >-
-  https://images.unsplash.com/photo-1497633762265-9d179a990aa6?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxOTcwMjR8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb258ZW58MHx8fHwxNzA2Mjc2NzA5fDA&ixlib=rb-4.0.3&q=85
+  https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxOTcwMjR8MHwxfHNlYXJjaHwyfHxlZHVjYXRpb258ZW58MHx8fHwxNzk1ODcwNzM3fDA&ixlib=rb-4.1.0&q=85
 coverY: 0
+coverHeight: 325
 ---
 
 # 무료제공 중인 코딩교육용 온라인 북들
@@ -13,7 +14,7 @@ coverY: 0
 {% step %}
 <details>
 
-<summary><a href="https://drive.google.com/drive/folders/0Bxlz_NEGHyoPU05lSHNxT3BSVG8?resourcekey=0-AX-hHuiZ_GMVdm0jQlaFbQ"><strong>엔트리 블록코딩 초급 (기존 무료책 활용)</strong></a></summary>
+<summary><a href="https://drive.google.com/drive/folders/0Bxlz_NEGHyoPU05lSHNxT3BSVG8?resourcekey=0-AX-hHuiZ_GMVdm0jQlaFbQ"><strong>엔트리 블록코딩 기초 (기존 무료책 활용)</strong></a></summary>
 
 
 
@@ -23,7 +24,7 @@ coverY: 0
 {% step %}
 <details>
 
-<summary><a href="https://drive.google.com/drive/folders/0Bxlz_NEGHyoPU05lSHNxT3BSVG8?resourcekey=0-AX-hHuiZ_GMVdm0jQlaFbQ"><strong>엔트리 블록코딩 중급 (기존 무료책 활용)</strong></a></summary>
+<summary><a href="https://drive.google.com/drive/folders/0Bxlz_NEGHyoPU05lSHNxT3BSVG8?resourcekey=0-AX-hHuiZ_GMVdm0jQlaFbQ"><strong>엔트리 블록코딩 초・중급 (기존 무료책 활용)</strong></a></summary>
 
 
 
@@ -173,9 +174,15 @@ coverY: 0
 
 ***
 
+## 코딩교육용 무료 제공 도구들
+
+<table><thead><tr><th width="118.4034423828125">구분</th><th width="147.3746337890625">Tool 이름</th><th>용도</th></tr></thead><tbody><tr><td rowspan="2">코딩용 에디터</td><td><a href="https://github.com/JeongJun-Lee/entry-offline"><strong>엔트리 커스텀 버전</strong></a></td><td><ul><li>AI용 코딩블록 포함 100% 오프라인 환경에서 사용가능 </li><li>아두이노용 코딩블록 → C++ 코드로의 컨버전 기능제공</li><li>코딩블록 →엔트리파이썬 으로의 더 정교한 코드변환</li></ul></td></tr><tr><td><a href="https://github.com/roboticsware/mu/releases"><strong>Mu 커스텀 버전</strong></a></td><td><ul><li> 파이썬 기반 PICO 와  ESP 보드기반 교육용에 최적화</li></ul></td></tr><tr><td>라이브러리들</td><td>라이브러리들</td><td><ul><li><a href="https://pgzhelper-rw.readthedocs.io/ko/latest/"><strong>파이게임제로</strong>용 파이썬 라이브러리</a></li><li><a href="https://github.com/roboticsware/pylib_neobot"><strong>네오쏘코</strong>용 파이썬 라이브러리</a></li><li><a href="https://picozero-rw.readthedocs.io/ko/latest/"><strong>Pico 보드</strong>용 파이썬 라이브러리</a></li><li><a href="https://espzero.readthedocs.io/ko/latest/"><strong>ESP 보드</strong>용 파이썬 라이브러리</a></li></ul></td></tr><tr><td>타이핑</td><td><a href="https://github.com/roboticsware/OpenTyping"><strong>TezTer</strong></a></td><td><ul><li>외국인이 자국어 타이핑 또는 한국어 타이핑 연습앱</li></ul></td></tr></tbody></table>
+
+***
+
 ### 여러분의 후원은 컨텐트 제작에 큰 힘이 됩니다!!​​ <mark style="color:$success;">후원해주시는 분들께 작은 선물로....</mark>
 
-* <mark style="color:$success;">\[</mark><mark style="color:$success;">**혜택 1**</mark><mark style="color:$success;">]</mark> **1회 후원마다** **원하시는 온라인 북 1권의 PDF 버전**을 드립니다. (_후원완료 후, **PDF로 받기 원하시는 책명, 후원하신 날짜와 시각, 입금자명을 적어서** 위에 언급된 저저의 이메일로 메일 한 통 남겨주세요. 해당 메일의 회신으로 파일 보내드리겠습니다. 감사합니다.)_
+* <mark style="color:$success;">\[</mark><mark style="color:$success;">**혜택 1**</mark><mark style="color:$success;">]</mark> **1회 후원마다** **원하시는 이북의 PDF 버전 1개**를 드립니다. (_후원완료 후, **PDF로 받기 원하시는 책명, 후원하신 날짜와 시각, 입금자명을 적어서** 위에 언급된 저저의 이메일로 메일 한 통 남겨주세요. 해당 메일의 회신으로 파일 보내드리겠습니다. 감사합니다.)_
 * <mark style="color:$success;">\[</mark><mark style="color:$success;">**혜택 2**</mark><mark style="color:$success;">]</mark> 책 내용 버전 업그레이드 시 PDF 파일 무료 업그레이드
 * <mark style="color:$success;">\[</mark><mark style="color:$success;">**혜택 3**</mark><mark style="color:$success;">]</mark> 마스터편 출간 전 책을 가장 먼저 읽어보실 수 있게 **베타 리더**로 초대됩니다.
 
