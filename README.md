@@ -69,8 +69,8 @@ coverY: 0
 
 </details>
 {% endstep %}
-{% endstepper %}
 
+{% step %}
 {% columns %}
 {% column %}
 ## 텍스트 코딩 트랙
@@ -172,6 +172,8 @@ coverY: 0
 {% endstepper %}
 {% endcolumn %}
 {% endcolumns %}
+{% endstep %}
+{% endstepper %}
 
 ***
 
