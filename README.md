@@ -74,15 +74,6 @@ coverY: 0
 {% columns %}
 {% column %}
 ## 텍스트 코딩 트랙
-{% endcolumn %}
-
-{% column %}
-## 피지컬 컴퓨팅 트랙
-{% endcolumn %}
-{% endcolumns %}
-
-{% columns %}
-{% column %}
 {% stepper %}
 {% step %}
 <details>
@@ -127,6 +118,7 @@ coverY: 0
 {% endcolumn %}
 
 {% column %}
+## 피지컬 컴퓨팅 트랙
 {% stepper %}
 {% step %}
 <details>
