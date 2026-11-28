@@ -8,6 +8,10 @@ coverHeight: 325
 
 # 무료제공 중인 코딩교육용 온라인 북들
 
+{% hint style="info" %}
+현재 안내되고 있는 코딩교육 학습 트랙은 현재 특정 개도국 공교육에서 아이들을 가르치는데 실제 활용되고 있는 커리큘럼 입니다. 한국에서도 얼마든지 필요에 따라 자유롭게 활용이 가능하시며, 혹시 필요한 도움이 있으시면 이메일(roboticsware.uz@gmail.com)으로 연락부탁드립니다.
+{% endhint %}
+
 ## 트랙 공통
 
 {% stepper %}
@@ -64,7 +68,7 @@ coverHeight: 325
 {% step %}
 <details>
 
-<summary><a href="http://jjlee.gitbook.io/pytthon-pygame_zero_basic"><strong>엔트리 기초책 기반 파이썬 초급</strong></a></summary>
+<summary><a href="https://jjlee.gitbook.io/pygame_zero-entry_basic"><strong>엔트리 기초책 기반 파이썬 초급</strong></a></summary>
 
 [이전 서인 엔트리-파이썬](https://app.gitbook.com/o/VlyovjzwlgPdLGXwHogx/s/nDUP8xZ7pbezrK2wo5dX/)을 통해 파이썬 생기초 문법을 뗀 사람들 위한 다음 단계의 책입니다.[네이버에서 공개한 엔트리 블록코딩 기초책(원제: 차근차근 따라하며 배우는 엔트리 프로그래밍-기초)의 7개 예제](https://m.blog.naver.com/erke2000/220640141178)를 파이썬 코딩으로 클론(clone)하면서 좀더 심화된 파이썬 텍스트 코딩과 문법을 배웁니다. 파이썬 게임제작 라이브러리인 파이게임(PyGame)을 더 간략화한 파이게임 제로(PyGame Zero) 라이브러리를 활용한 쉬운 접근을 시도합니다.[그 다음단계의 책](./#id-70)인 본격적인 파이썬 게임을 만들며 파이썬 코딩을 배우기 위한 사전 기초 지식을 습득하는 단계로 활용합니다.
 
@@ -78,7 +82,7 @@ coverHeight: 325
 {% step %}
 <details>
 
-<summary><a href="./#undefined-14"><strong>파이게임제로 기반 파이썬 중급</strong></a></summary>
+<summary><a href="https://jjlee.gitbook.io/python-pygame_zero"><strong>파이게임제로 기반 파이썬 중급</strong></a></summary>
 
 이전의 두 권([엔트리-파이썬](./#undefined-1), [엔트리 기초책으로 파이썬 배우기](./#id-7))의 책을 거쳐오지 않았더라도, 본인이 어느 정도 파이썬 기초 문법은 안다고 여기는 분들을 위한 다음 단계의 책입니다. 배우다가 금새 지치게 만드는 **기존의 언어문법 위주의 책이 아닌, "프로젝트 기반으로 배우기" 라는 이미 블록 코딩 때에도 수없이 경험해 봤고, 그렇게 성장해 왔던 우리의 기존 성장루트를 그대로 적용한 게임제작을 기반으로 파이썬 언어 배우기라는 방법으로** 씌여졌습니다. [이전 서](./#id-7)와 동일하게 파이썬 게임제작 라이브러리인 파이게임(PyGame)을 더 간략화한 파이게임 제로(PyGame Zero) 라이브러리를 활용한 쉬운 접근을 시도합니다.
 
