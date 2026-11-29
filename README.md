@@ -186,7 +186,7 @@ coverHeight: 325
 
 ### 여러분의 후원은 컨텐트 제작에 큰 힘이 됩니다!!​​ <mark style="color:$success;">후원해주시는 분들께 작은 선물로....</mark>
 
-* <mark style="color:$success;">\[</mark><mark style="color:$success;">**혜택 1**</mark><mark style="color:$success;">]</mark> **1회 후원마다** **원하시는 이북의 PDF 버전 1개**를 드립니다. (_후원완료 후, **PDF로 받기 원하시는 책명, 후원하신 날짜와 시각, 입금자명을 적어서** 위에 언급된 저저의 이메일로 메일 한 통 남겨주세요. 해당 메일의 회신으로 파일 보내드리겠습니다. 감사합니다.)_
+* <mark style="color:$success;">\[</mark><mark style="color:$success;">**혜택 1**</mark><mark style="color:$success;">]</mark> **1회 후원마다** **원하시는 이북의 PDF 버전 1개**를 드립니다. (_후원완료 후, **PDF로 받기 원하시는 책명, 후원하신 날짜와 시각, 입금자명을 적어서** 위에 언급된 저저의 이메일(_&#x63;omseong@gmail.com)_로 메일 한 통 남겨주세요. 해당 메일의 회신으로 파일 보내드리겠습니다. 감사합니다.)_
 * <mark style="color:$success;">\[</mark><mark style="color:$success;">**혜택 2**</mark><mark style="color:$success;">]</mark> 책 내용 버전 업그레이드 시 PDF 파일 무료 업그레이드
 * <mark style="color:$success;">\[</mark><mark style="color:$success;">**혜택 3**</mark><mark style="color:$success;">]</mark> 마스터편 출간 전 책을 가장 먼저 읽어보실 수 있게 **베타 리더**로 초대됩니다.
 
